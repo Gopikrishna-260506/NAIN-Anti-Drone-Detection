@@ -1,7 +1,9 @@
-# NAIN Anti-Drone Detection System
+﻿# NAIN Anti-Drone Detection System
+
+RF-Based Anti-Drone Detection System using HackRF One, Machine Learning and Raspberry Pi 5.
 
 ## Project Overview
-An RF-based anti-drone detection system using HackRF One and Machine Learning.
+An RF-based anti-drone detection system designed to identify drone-related radio frequency signals using machine learning.
 
 ## Technologies
 - Python
@@ -11,16 +13,21 @@ An RF-based anti-drone detection system using HackRF One and Machine Learning.
 - Raspberry Pi 5 (planned hardware integration)
 
 ## Machine Learning Model
-File: nain_four_class_classifier.pkl
+Model file: nain_four_class_classifier.pkl
 
-Classes:
+Classification categories:
 - Drone
 - WiFi
 - Bluetooth
 - Unknown
 
 ## Project Goal
-Detect drone-related RF signals and provide a detection status through a dashboard.
+Detect drone-related RF signals and provide detection status through a dashboard.
+
+## Project Files
+- docs/ - Google Colab classification notebook
+- nain_four_class_classifier.pkl - Trained machine learning model
+- README.md - Project documentation
 
 ## Disclaimer
 This is a prototype system. RF classification does not guarantee identification of a drone.
